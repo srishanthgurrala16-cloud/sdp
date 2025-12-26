@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Feedback - Citizen</title>
+    <link rel="stylesheet" href="../cssfiles/citizen.css">
+</head>
+<body>
+
+<div id="citizen-panel" style="width:100%; height:100%;">
+
+    <div class="sidebar">
+        <div class="logo">
+            <h2>👤 Citizen</h2>
+        </div>
+        <nav>
+            <a href="citizen.html">📢 Report Issue</a>
+            <a href="feedback.html" class="active">💬 My Feedback</a>
+            <a href="responses.html">📋 Responses</a>
+            <a href="profile.html">👤 Profile</a>
+        </nav>
+        <button onclick="logoutCitizen()" class="logout">🚪 Logout</button>
+    </div>
+
+    <div class="main-content">
+        <header>
+            <h1>My Feedback</h1>
+            <p>View and manage your feedback</p>
+        </header>
+
+        <div class="card">
+            <h2>Submitted Feedback</h2>
+            <div class="user-list">
+                <div class="user-item">Feedback on Issue #102 - Submitted 2 days ago</div>
+                <div class="user-item">Feedback on Road Repair - Submitted 1 week ago</div>
+                <div class="user-item">General Feedback - Submitted 2 weeks ago</div>
+            </div>
+        </div>
+
+        <div class="card" style="margin-top: 25px;">
+            <h2>Submit New Feedback</h2>
+            <form>
+                <textarea placeholder="Your feedback..."></textarea>
+                <button type="submit">Submit Feedback</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+
+    <script src="../jsfiles/feedback.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help Desk - ConnectHub</title>
+    <link rel="stylesheet" href="../cssfiles/homepage.css">
+</head>
+<body>
+<div id="homepage-panel">
+    <!-- SIDEBAR (same as homepage) -->
+    <div class="sidebar">
+        <div class="logo"><h2>🌐 ConnectHub</h2></div>
+        <nav>
+            <a href="homepage.html">🏠 Dashboard</a>
+            <a href="#helpdesk" class="active">🆘 Help Desk</a>
+            <a href="news.html">📰 News</a>
+            <a href="#settings">⚙️ Settings</a>
+        </nav>
+        <button onclick="adminLogin()" class="admin-login">🔐 Admin</button>
+        <button onclick="logout()" class="logout">🚪 Logout</button>
+    </div>
+
+    <!-- HELP DESK CONTENT -->
+    <div class="main-content">
+        <button id="themeToggle">🌙 Switch Theme</button>
+        
+        <header class="header">
+            <h1>🆘 Help Desk</h1>
+            <p>Get support for ConnectHub platform</p>
+        </header>
+
+        <div class="help-content">
+            <!-- FAQ Section -->
+            <div class="help-card">
+                <h2>❓ Frequently Asked Questions</h2>
+                <div class="faq-item">
+                    <h3>How to login as Citizen?</h3>
+                    <p>Click "Citizen Login" on homepage → use your registered mobile/email</p>
+                </div>
+                <div class="faq-item">
+                    <h3>How to report an issue?</h3>
+                    <p>Go to Dashboard → "Report Issue" → fill form → submit</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Politician not responding?</h3>
+                    <p>Escalate to Moderator → track status in "My Reports"</p>
+                </div>
+            </div>
+
+            <!-- Quick Actions -->
+            <div class="help-card">
+                <h2>⚡ Quick Actions</h2>
+                <div class="quick-actions">
+                    <a href="#" class="quick-btn">📞 Contact Support</a>
+                    <a href="#" class="quick-btn">📋 Track Issue</a>
+                    <a href="#" class="quick-btn">💬 Live Chat</a>
+                </div>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="help-card">
+                <h2>📧 Contact Us</h2>
+                <p><strong>Email:</strong> support@connecthub.in</p>
+                <p><strong>Phone:</strong> 1800-123-4567</p>
+                <p><strong>Working Hours:</strong> 9AM - 9PM IST</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    <script src="../jsfiles/helpdesk.js"></script>
+
+</body>
+</html>

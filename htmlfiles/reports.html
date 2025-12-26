@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports - Admin</title>
+    <link rel="stylesheet" href="../cssfiles/admin.css">
+</head>
+<body>
+
+<div id="admin-panel" style="width:100%; height:100%;">
+
+    <div class="sidebar">
+        <div class="logo">
+            <h2> Admin</h2>
+        </div>
+        <nav>
+            <a href="admin.html">👥 Users</a>
+            <a href="reports.html" class="active">📊 Reports</a>
+            <a href="moderation.html">🚨 Moderation</a>
+            <a href="#settings">⚙️ Settings</a>
+        </nav>
+        <button onclick="logout()" class="logout">🚪 Logout</button>
+    </div>
+
+    <div class="main-content">
+        <header>
+            <h1>Reports</h1>
+            <p>View system reports and analytics</p>
+        </header>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h3>1452</h3>
+                <p>Total Users</p>
+            </div>
+            <div class="stat-card">
+                <h3>89</h3>
+                <p>Active Issues</p>
+            </div>
+            <div class="stat-card">
+                <h3>156</h3>
+                <p>Resolved Issues</p>
+            </div>
+            <div class="stat-card">
+                <h3>23</h3>
+                <p>Politicians</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Issue Reports</h2>
+            <div class="user-list">
+                <div class="user-item">Road Damage - 15 reports</div>
+                <div class="user-item">Water Supply - 12 reports</div>
+                <div class="user-item">Electricity - 8 reports</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    <script src="../jsfiles/reports.js"></script>
+
+</body>
+</html>

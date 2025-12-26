@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responses - Citizen</title>
+    <link rel="stylesheet" href="../cssfiles/citizen.css">
+</head>
+<body>
+
+<div id="citizen-panel" style="width:100%; height:100%;">
+
+    <div class="sidebar">
+        <div class="logo">
+            <h2>👤 Citizen</h2>
+        </div>
+        <nav>
+            <a href="citizen.html">📢 Report Issue</a>
+            <a href="feedback.html">💬 My Feedback</a>
+            <a href="responses.html" class="active">📋 Responses</a>
+            <a href="profile.html">👤 Profile</a>
+        </nav>
+        <button onclick="logoutCitizen()" class="logout">🚪 Logout</button>
+    </div>
+
+    <div class="main-content">
+        <header>
+            <h1>Responses</h1>
+            <p>View responses to your issues</p>
+        </header>
+
+        <div class="card">
+            <h2>Issue Responses</h2>
+            <div class="user-list">
+                <div class="user-item">
+                    <strong>Issue #102 - Road Damage</strong><br>
+                    Response: Work will start next week. - Municipality
+                </div>
+                <div class="user-item">
+                    <strong>Issue #98 - Water Supply</strong><br>
+                    Response: Issue resolved. - Water Department
+                </div>
+                <div class="user-item">
+                    <strong>Issue #85 - Street Light</strong><br>
+                    Response: Scheduled for repair. - Electricity Board
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    <script src="../jsfiles/responses.js"></script>
+
+</body>
+</html>

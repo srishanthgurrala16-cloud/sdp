@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ConnectHub - Homepage</title>
+    <link rel="stylesheet" href="../cssfiles/homepage.css">
+</head>
+<body>
+
+<div id="homepage-panel">
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <div class="logo">
+            <h2>🌐 ConnectHub</h2>
+        </div>
+        <nav>
+            <a href="#dashboard" class="active">🏠 Dashboard</a>
+            <a href="helpdesk.html">🆘 Help Desk</a>
+            <a href="news.html">📰 News</a>
+            <a href="#settings">⚙️ Settings</a>
+        </nav>
+        <button onclick="adminLogin()" class="admin-login">🔐 Admin</button>
+        <button onclick="logout()" class="logout">🚪 Logout</button>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main-content">
+        <button id="themeToggle">🌙 Switch Theme</button>
+        
+        <header class="header">
+            <h1>Welcome to Home page</h1>
+            <p>Your platform for citizen-politician interaction</p>
+        </header>
+
+        <div class="login-card">
+            <h2>Login to Your Portal</h2>
+            <div class="login-options">
+                <button onclick="loginAsCitizen()" class="login-btn citizen-btn">👤 Citizen Login</button>
+                <button onclick="loginAsPolitician()" class="login-btn politician-btn">🏛️ Politician Login</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <script src="../jsfiles/homepage.js"></script>
+
+</body>
+</html>

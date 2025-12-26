@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - Citizen</title>
+    <link rel="stylesheet" href="../cssfiles/citizen.css">
+</head>
+<body>
+
+<div id="citizen-panel" style="width:100%; height:100%;">
+
+    <div class="sidebar">
+        <div class="logo">
+            <h2>👤 Citizen</h2>
+        </div>
+        <nav>
+            <a href="citizen.html">📢 Report Issue</a>
+            <a href="feedback.html">💬 My Feedback</a>
+            <a href="responses.html">📋 Responses</a>
+            <a href="profile.html" class="active">👤 Profile</a>
+        </nav>
+        <button onclick="logoutCitizen()" class="logout">🚪 Logout</button>
+    </div>
+
+    <div class="main-content">
+        <header>
+            <h1>My Profile</h1>
+            <p>Manage your account information</p>
+        </header>
+
+        <div class="card">
+            <h2>Profile Information</h2>
+            <form>
+                <input type="text" placeholder="Full Name" value="">
+                <input type="email" placeholder="Email" value="@example.com">
+                <input type="text" placeholder="Phone" value="123-456-7890">
+                <input type="text" placeholder="Address" value="123 Main St">
+                <button type="submit">Update Profile</button>
+            </form>
+        </div>
+
+        <div class="card" style="margin-top: 25px;">
+            <h2>Account Settings</h2>
+            <div class="user-list">
+                <div class="user-item">Change Password</div>
+                <div class="user-item">Notification Preferences</div>
+                <div class="user-item">Privacy Settings</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    <script src="../jsfiles/profile.js"></script>
+
+</body>
+</html>

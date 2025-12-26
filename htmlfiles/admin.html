@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - ConnectHub</title>
+    <link rel="stylesheet" href="../cssfiles/admin.css">
+
+    <!-- Check login -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const loggedIn = localStorage.getItem("isLoggedIn");
+            if (loggedIn === "true") {
+                document.getElementById("login-section").style.display = "none";
+                document.getElementById("admin-panel").style.display = "flex";
+            }
+        });
+    </script>
+</head>
+<body>
+<style>
+ 
+</style>
+<!-- ========== LOGIN SECTION ========== -->
+<div id="login-section" class="login-box">
+    <h2>Admin Login</h2>
+
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+
+    <button onclick="login()">Login</button>
+
+    <p id="error" class="error"></p>
+</div>
+
+
+
+<!-- ========== ADMIN PANEL SECTION ========== -->
+<div id="admin-panel" style="display:none; width:100%; height:100%;">
+
+    <div class="sidebar">
+        <div class="logo">
+            <h2> Admin</h2>
+        </div>
+        <nav>
+            <a href="homepage.html">🏠 Dashboard</a>
+            <a href="#users" class="active">👥 Users</a>
+            <a href="reports.html">📊 Reports</a>
+            <a href="moderation.html">🚨 Moderation</a>
+            <a href="admin_settings.html">⚙️ Settings</a>
+        </nav>
+        <button onclick="logout()" class="logout">🚪 Logout</button>
+    </div>
+
+    <div class="main-content">
+        <header>
+            <h1>Admin Control Panel</h1>
+            <p>Complete system management</p>
+        </header>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h3>1452</h3>
+                <p>Total Citizens</p>
+            </div>
+            <div class="stat-card">
+                <h3>23</h3>
+                <p>Politicians</p>
+            </div>
+            <div class="stat-card">
+                <h3>12</h3>
+                <p>Pending Reports</p>
+            </div>
+            <div class="stat-card">
+                <h3>98%</h3>
+                <p>System Uptime</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>👥 Recent User Activity</h3>
+            <div class="user-list">
+                <div class="user-item">Citizen123 - Reported issue 2h ago</div>
+                <div class="user-item">Pol001 - Responded to 3 issues</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    <script src="../jsfiles/admin.js"></script>
+
+</body>
+</html>

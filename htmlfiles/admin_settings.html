@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - Admin</title>
+    <link rel="stylesheet" href="../cssfiles/admin.css">
+</head>
+<body>
+
+<div id="admin-panel" style="width:100%; height:100%;">
+
+    <div class="sidebar">
+        <div class="logo">
+            <h2> Admin</h2>
+        </div>
+        <nav>
+            <a href="admin.html">👥 Users</a>
+            <a href="reports.html">📊 Reports</a>
+            <a href="moderation.html">🚨 Moderation</a>
+            <a href="admin_settings.html" class="active">⚙️ Settings</a>
+        </nav>
+        <button onclick="logout()" class="logout">🚪 Logout</button>
+    </div>
+
+    <div class="main-content">
+        <header>
+            <h1>Settings</h1>
+            <p>Configure system settings</p>
+        </header>
+
+        <div class="card">
+            <h2>General Settings</h2>
+            <form>
+                <label>Site Name: <input type="text" value="ConnectHub"></label><br>
+                <label>Admin Email: <input type="email" value="admin@connecthub.com"></label><br>
+                <button type="submit">Save Changes</button>
+            </form>
+        </div>
+
+        <div class="card" style="margin-top: 25px;">
+            <h2>Security Settings</h2>
+            <p>Enable two-factor authentication</p>
+            <button>Enable 2FA</button>
+        </div>
+    </div>
+</div>
+
+
+    <script src="../jsfiles/adminsettings.js"></script>
+
+
+</body>
+</html>

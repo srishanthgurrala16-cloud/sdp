@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ConnectHub - Politician Dashboard</title>
+    <link rel="stylesheet" href="../cssfiles/politician.css">
+    
+</head>
+<body>
+
+    <!-- ========== LOGIN SECTION ========== -->
+<div id="login-section" class="login-box">
+    <h2>politician Login</h2>
+
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+
+    <button id="loginBtn">Login</button>
+
+    <p id="error-msg" class="error"></p>
+</div>
+
+    <!-- DASHBOARD PAGE -->
+    <div id="dashboard-page" class="dashboard-container" style="display: none;">
+        <div class="sidebar">
+            <div class="logo">
+                <h2> Politician</h2>
+            </div>
+            <nav>
+                <a href="homepage.html">🏠 Dashboard</a>
+                <a href="#issues" class="active">📋 Pending Issues</a>
+                <a href="responses_politician.html">✍️ My Responses</a>
+                <a href="postupdates.html">📢 Post Update</a>
+                <a href="analytics.html">📊 Analytics</a>
+            </nav>
+            <button id="logoutBtn" class="logout">🚪 Logout</button>
+        </div>
+
+        <div class="main-content">
+            <header>
+                <h1>Politician Dashboard</h1>
+                <p>Manage citizen issues and communicate updates</p>
+            </header>
+
+            <div class="content-area" id="issues-section">
+                <div class="card">
+                    <h3>📋 Pending Issues (5 New)</h3>
+                    <div class="issue-list">
+                        <div class="issue-item">
+                            <h4>Road Damage - Gandhi Nagar</h4>
+                            <p>Reported 2 hours ago by Citizen123</p>
+                            <button onclick="respond(1)">Respond</button>
+                        </div>
+                        <div class="issue-item">
+                            <h4>Water Supply Issue</h4>
+                            <p>Reported 1 day ago by Citizen456</p>
+                            <button onclick="respond(2)">Respond</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="../jsfiles/political.js"></script>
+
+</body>
+</html>

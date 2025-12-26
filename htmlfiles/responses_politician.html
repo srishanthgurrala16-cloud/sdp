@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Responses - Politician</title>
+    <link rel="stylesheet" href="../cssfiles/politician.css">
+</head>
+<body>
+
+<div id="politician-panel" style="width:100%; height:100%;">
+
+    <div class="sidebar">
+        <div class="logo">
+            <h2> Politician</h2>
+        </div>
+        <nav>
+            <a href="politician.html">📋 Pending Issues</a>
+            <a href="responses_politician.html" class="active">✍️ My Responses</a>
+            <a href="postupdates.html">📢 Post Update</a>
+            <a href="analytics.html">📊 Analytics</a>
+        </nav>
+        <button onclick="logoutPolitician()" class="logout">🚪 Logout</button>
+    </div>
+
+    <div class="main-content">
+        <header>
+            <h1>My Responses</h1>
+            <p>View your responses to citizen issues</p>
+        </header>
+
+        <div class="card">
+            <h2>Response History</h2>
+            <div class="user-list">
+                <div class="user-item">
+                    <strong>Issue #102 - Road Damage</strong><br>
+                    Response: Work will start next week. - 2 days ago
+                </div>
+                <div class="user-item">
+                    <strong>Issue #98 - Water Supply</strong><br>
+                    Response: Issue resolved. - 1 week ago
+                </div>
+                <div class="user-item">
+                    <strong>Issue #85 - Street Light</strong><br>
+                    Response: Scheduled for repair. - 2 weeks ago
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    <script src="../jsfiles/reponse_political.js"></script>
+
+</body>
+</html>

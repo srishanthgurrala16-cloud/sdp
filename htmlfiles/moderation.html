@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moderation - Admin</title>
+    <link rel="stylesheet" href="../cssfiles/admin.css">
+</head>
+<body>
+
+<div id="admin-panel" style="width:100%; height:100%;">
+
+    <div class="sidebar">
+        <div class="logo">
+            <h2> Admin</h2>
+        </div>
+        <nav>
+            <a href="admin.html">👥 Users</a>
+            <a href="reports.html">📊 Reports</a>
+            <a href="moderation.html" class="active">🚨 Moderation</a>
+            <a href="#settings">⚙️ Settings</a>
+        </nav>
+        <button onclick="logout()" class="logout">🚪 Logout</button>
+    </div>
+
+    <div class="main-content">
+        <header>
+            <h1>Moderation</h1>
+            <p>Manage content and user reports</p>
+        </header>
+
+        <div class="card">
+            <h2>Reported Content</h2>
+            <div class="user-list">
+                <div class="user-item">Issue #102 - Inappropriate content <button>Review</button></div>
+                <div class="user-item">User Comment - Spam <button>Review</button></div>
+                <div class="user-item">Feedback #45 - Offensive language <button>Review</button></div>
+            </div>
+        </div>
+
+        <div class="card" style="margin-top: 25px;">
+            <h2>User Bans</h2>
+            <div class="user-list">
+                <div class="user-item">User123 - Banned for 7 days</div>
+                <div class="user-item">Citizen456 - Warning issued</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    <script src="../jsfiles/moderator.js"></script>
+
+</body>
+</html>

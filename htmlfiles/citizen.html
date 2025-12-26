@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Citizen - ConnectHub</title>
+    <link rel="stylesheet" href="../cssfiles/citizen.css">
+
+    <!-- Auto-Login Check -->
+    
+</head>
+<body>
+<!-- ==========================
+       LOGIN SECTION
+=========================== -->
+<div id="login-section" class="login-box">
+    <h2>Citizen Login</h2>
+
+    <input type="text" id="c-username" placeholder="Enter your Username">
+    <input type="password" id="c-password" placeholder="Enter Password">
+
+    <button onclick="loginCitizen()">Login</button>
+
+    <p id="c-error" class="error"></p>
+</div>
+
+
+
+<!-- ==========================
+       CITIZEN DASHBOARD
+=========================== -->
+<div id="citizen-panel" style="display:none; width:100%; height:100%;">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <div class="logo">
+            <h2>👤 Citizen</h2>
+        </div>
+        <nav>
+            <a href="homepage.html">🏠 Dashboard</a>
+            <a href="#report" class="active">📢 Report Issue</a>
+            <a href="feedback.html">💬 My Feedback</a>
+            <a href="responses.html">📋 Responses</a>
+            <a href="profile.html">👤 Profile</a>
+        </nav>
+        <button onclick="logoutCitizen()" class="logout">🚪 Logout</button>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main-content">
+        <header>
+            <h1>Citizen Dashboard</h1>
+            <p>Welcome back! Report local issues here.</p>
+        </header>
+
+        <!-- DASHBOARD STATS (Admin Style) -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h3>12</h3>
+                <p>Issues Reported</p>
+            </div>
+            <div class="stat-card">
+                <h3>4</h3>
+                <p>Feedback Submitted</p>
+            </div>
+            <div class="stat-card">
+                <h3>7</h3>
+                <p>Responses Received</p>
+            </div>
+            <div class="stat-card">
+                <h3>100%</h3>
+                <p>Profile Completed</p>
+            </div>
+        </div>
+
+        <!-- REPORT FORM -->
+        <div class="card">
+            <h3>📢 Report New Issue</h3>
+
+            <form id="issueForm">
+                <input type="text" id="issueTitle" placeholder="Issue Title">
+
+                <textarea id="issueDesc" placeholder="Describe the problem..."></textarea>
+
+                <select id="issueCategory">
+                    <option>Infrastructure</option>
+                    <option>Water Supply</option>
+                    <option>Electricity</option>
+                    <option>Health</option>
+                    <option>Others</option>
+                </select>
+
+                <input type="file" id="issueImage">
+
+                <button type="submit">Submit Issue</button>
+            </form>
+        </div>
+
+        <!-- RECENT ACTIVITY -->
+        <div class="card" style="margin-top: 25px;">
+            <h3>🕒 Recent Activity</h3>
+            <div class="user-list">
+                <div class="user-item">Issue #102 - Submitted 2h ago</div>
+                <div class="user-item">Feedback replied by Municipality</div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+    <script src="../jsfiles/citizen.js"></script>
+
+</body>
+</html>

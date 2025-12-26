@@ -1,0 +1,4 @@
+function redirectToLogin(event) {
+            event.preventDefault(); // Prevent form submission
+            window.location.href = 'login.html';
+        }

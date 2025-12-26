@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Updates - Politician</title>
+    <link rel="stylesheet" href="../cssfiles/politician.css">
+</head>
+<body>
+
+<div id="politician-panel" style="width:100%; height:100%;">
+
+    <div class="sidebar">
+        <div class="logo">
+            <h2> Politician</h2>
+        </div>
+        <nav>
+            <a href="politician.html">📋 Pending Issues</a>
+            <a href="responses_politician.html">✍️ My Responses</a>
+            <a href="postupdates.html" class="active">📢 Post Update</a>
+            <a href="analytics.html">📊 Analytics</a>
+        </nav>
+        <button onclick="logoutPolitician()" class="logout">🚪 Logout</button>
+    </div>
+
+    <div class="main-content">
+        <header>
+            <h1>Post Updates</h1>
+            <p>Share updates with citizens</p>
+        </header>
+
+        <div class="card">
+            <h2>Post New Update</h2>
+            <form>
+                <input type="text" placeholder="Update Title">
+                <textarea placeholder="Update content..."></textarea>
+                <button type="submit">Post Update</button>
+            </form>
+        </div>
+
+        <div class="card" style="margin-top: 25px;">
+            <h2>Previous Updates</h2>
+            <div class="user-list">
+                <div class="user-item">Road Construction Update - Posted 3 days ago</div>
+                <div class="user-item">Water Supply Improvement - Posted 1 week ago</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    <script src="../jsfiles/postupdates.js"></script>
+
+</body>
+</html>
